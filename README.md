@@ -1,4 +1,6 @@
-![Phạm Nhật Thắng · Full-stack Developer](assets/hue.png)
+[![Phạm Nhật Thắng · Full-stack Developer](assets/hue.png)](https://pham-nhat-thang.vercel.app/)
+
+[**View my portfolio ↗**](https://pham-nhat-thang.vercel.app/)
 
 ## Hi, I’m Thắng 👋
 
