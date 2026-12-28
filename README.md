@@ -4,14 +4,15 @@
 
 ## Hi, I’m Thắng 👋
 
-I build web and mobile apps with **React, Next.js and React Native**. On the backend, I work with **Spring Boot, Django and Express**.
+I’m a full-stack developer. I build web apps with **React and Next.js**, mobile apps with **Flutter and React Native**, and APIs with **FastAPI, Spring Boot, Django and Express**.
 
-I like working on the parts of a product that connect several screens and services. On [Gói Huế](https://github.com/ThangPham1301/TM-T), for example, a shopper can check out without an account, look up their order later and ask for help from the same page. I worked on the checkout UI, the APIs and the database changes behind that flow.
+On [PBL6 – INNOIR Streetwear](https://pham-nhat-thang.vercel.app/project.html?project=innoir), I worked on a checkout problem that also affects returns. When a shopper uses several vouchers and returns one item, how much should they get back? I updated the pricing logic so the refund matches what they actually paid for that item.
 
 ## Selected projects
 
-| Project | My contributions | Code |
+| Project | My contributions | Code & demos |
 | --- | --- | --- |
+| **[PBL6 – INNOIR Streetwear](https://pham-nhat-thang.vercel.app/project.html?project=innoir)** | Built Flutter screens for shopping, checkout and returns. Updated voucher and refund calculations in FastAPI and Supabase. | Private repository · [Interactive mockup](https://pham-nhat-thang.vercel.app/project.html?project=innoir) |
 | **[Gói Huế](https://github.com/ThangPham1301/TM-T)** | Guest checkout and order tracking, cash on delivery, a VietQR demo, pricing rules and after-sales support. | [Guest orders](https://github.com/ThangPham1301/TM-T/commit/9c14bf13e88aec9b73a2a5ec3469a328411d1e0f) · [Pricing](https://github.com/ThangPham1301/TM-T/commit/ca49872fa8b5b7ed56d9f77dd36453b44de29573) |
 | **[Document Q&A](https://github.com/ThangPham1301/RAG_FE_QLDA01)** | Chat, shared document uploads, OCR for scanned Vietnamese documents and conversation evaluations. | [React](https://github.com/ThangPham1301/RAG_FE_QLDA01/commit/258ef6fbb33e758e759d6cacd2c884a259de91e5) · [Django](https://github.com/ThangPham1301/RAG_BE_QLDA01/commit/40e3aba62a39e3ed86eaa04b36bcdb34db5ed411) |
 | **[Spotify Mini](https://github.com/leminhkhai345/Spotify-Mini)** | Mobile library, playlist and album editing, custom covers and artist dashboard. | [Playlist UI & API](https://github.com/leminhkhai345/Spotify-Mini/commit/329f17624ed1c320d8ac52e4294af3fd293fdd29) |
@@ -21,6 +22,8 @@ I like working on the parts of a product that connect several screens and servic
 ## Languages & tools
 
 <p>
+  <a href="https://flutter.dev/"><img src="assets/icons/flutter.svg" width="52" height="52" alt="Flutter" title="Flutter"></a>
+  <a href="https://dart.dev/"><img src="assets/icons/dart.svg" width="52" height="52" alt="Dart" title="Dart"></a>
   <a href="https://www.typescriptlang.org/"><img src="assets/icons/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/icons/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript"></a>
   <a href="https://react.dev/"><img src="assets/icons/react.svg" width="52" height="52" alt="React &amp; React Native" title="React &amp; React Native"></a>
@@ -33,6 +36,8 @@ I like working on the parts of a product that connect several screens and servic
 </p>
 
 <p>
+  <a href="https://fastapi.tiangolo.com/"><img src="assets/icons/fastapi.svg" width="52" height="52" alt="FastAPI" title="FastAPI"></a>
+  <a href="https://supabase.com/"><img src="assets/icons/supabase.svg" width="52" height="52" alt="Supabase" title="Supabase"></a>
   <a href="https://dev.java/"><img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java"></a>
   <a href="https://spring.io/projects/spring-boot"><img src="assets/icons/spring.svg" width="52" height="52" alt="Spring Boot" title="Spring Boot"></a>
   <a href="https://www.python.org/"><img src="assets/icons/python.svg" width="52" height="52" alt="Python" title="Python"></a>
@@ -45,9 +50,9 @@ I like working on the parts of a product that connect several screens and servic
 </p>
 
 - **Web** · TypeScript, JavaScript, React, Next.js, Tailwind CSS
-- **Backend** · Java, Spring Boot, Python, Django REST Framework, Node.js, Express
-- **Mobile** · React Native, Expo, MQTT
-- **Data** · PostgreSQL, MongoDB, ChromaDB, OCR
+- **Backend** · Python, FastAPI, Django REST Framework, Java, Spring Boot, Node.js, Express
+- **Mobile** · Dart, Flutter, React Native, Expo, MQTT
+- **Data** · Supabase, PostgreSQL, MongoDB, ChromaDB, OCR
 
 ## GitHub activity
 
