@@ -20,9 +20,37 @@ I like working on the parts of a product that connect several screens and servic
 
 ## Languages & tools
 
+<p>
+  <a href="https://www.typescriptlang.org/"><img src="assets/icons/typescript.svg" width="52" height="52" alt="TypeScript" title="TypeScript"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="assets/icons/javascript.svg" width="52" height="52" alt="JavaScript" title="JavaScript"></a>
+  <a href="https://react.dev/"><img src="assets/icons/react.svg" width="52" height="52" alt="React &amp; React Native" title="React &amp; React Native"></a>
+  <a href="https://nextjs.org/"><img src="assets/icons/nextjs.svg" width="52" height="52" alt="Next.js" title="Next.js"></a>
+  <a href="https://tailwindcss.com/"><img src="assets/icons/tailwindcss.svg" width="52" height="52" alt="Tailwind CSS" title="Tailwind CSS"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="assets/icons/html5.svg" width="52" height="52" alt="HTML5" title="HTML5"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="assets/icons/css3.svg" width="52" height="52" alt="CSS" title="CSS"></a>
+  <a href="https://expo.dev/"><img src="assets/icons/expo.svg" width="52" height="52" alt="Expo" title="Expo"></a>
+  <a href="https://git-scm.com/"><img src="assets/icons/git.svg" width="52" height="52" alt="Git" title="Git"></a>
+</p>
+
+<p>
+  <a href="https://dev.java/"><img src="assets/icons/java.svg" width="52" height="52" alt="Java" title="Java"></a>
+  <a href="https://spring.io/projects/spring-boot"><img src="assets/icons/spring.svg" width="52" height="52" alt="Spring Boot" title="Spring Boot"></a>
+  <a href="https://www.python.org/"><img src="assets/icons/python.svg" width="52" height="52" alt="Python" title="Python"></a>
+  <a href="https://www.djangoproject.com/"><img src="assets/icons/django.svg" width="52" height="52" alt="Django" title="Django"></a>
+  <a href="https://nodejs.org/"><img src="assets/icons/nodejs.svg" width="52" height="52" alt="Node.js" title="Node.js"></a>
+  <a href="https://expressjs.com/"><img src="assets/icons/express.svg" width="52" height="52" alt="Express" title="Express"></a>
+  <a href="https://www.postgresql.org/"><img src="assets/icons/postgresql.svg" width="52" height="52" alt="PostgreSQL" title="PostgreSQL"></a>
+  <a href="https://www.mongodb.com/"><img src="assets/icons/mongodb.svg" width="52" height="52" alt="MongoDB" title="MongoDB"></a>
+  <a href="https://www.docker.com/"><img src="assets/icons/docker.svg" width="52" height="52" alt="Docker" title="Docker"></a>
+</p>
+
 - **Web** · TypeScript, JavaScript, React, Next.js, Tailwind CSS
 - **Backend** · Java, Spring Boot, Python, Django REST Framework, Node.js, Express
 - **Mobile** · React Native, Expo, MQTT
 - **Data** · PostgreSQL, MongoDB, ChromaDB, OCR
+
+## GitHub activity
+
+[![GitHub contributions, current streak, best streak and weekly activity over the past year](https://raw.githubusercontent.com/ThangPham1301/ThangPham1301/activity/activity.svg)](https://github.com/ThangPham1301?tab=overview)
 
 [Browse my repositories →](https://github.com/ThangPham1301?tab=repositories)
