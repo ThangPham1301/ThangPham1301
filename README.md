@@ -1,4 +1,10 @@
-[![Phạm Nhật Thắng · Full-stack Developer](assets/hue.png)](https://pham-nhat-thang.vercel.app/)
+<a href="https://pham-nhat-thang.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hue.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hue-sunset.png">
+    <img src="./assets/hue.png" width="100%" alt="Phạm Nhật Thắng · Full-stack Developer">
+  </picture>
+</a>
 
 [**View my portfolio ↗**](https://pham-nhat-thang.vercel.app/)
 
